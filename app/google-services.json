@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647506314387",
+    "project_id": "living-together-88b7a",
+    "storage_bucket": "living-together-88b7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647506314387:android:845560fd565ece44907966",
+        "android_client_info": {
+          "package_name": "com.yourcompany.livingtogether"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlm7UoYo1kwmS0NkdIKuW7l-wWJTwKE8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,4 +1,4 @@
-package com.example.livingtogether;
+package com.yourcompany.livingtogether;
 
 import android.os.Bundle;
 
