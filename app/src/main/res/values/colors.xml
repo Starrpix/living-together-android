@@ -1,5 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Colors -->
+    <color name="teal_primary">#1BA39C</color>
+    <color name="teal_dark">#168F89</color>
+    <color name="teal_light">#4DB6AF</color>
+    <color name="purple_primary">#5E3FBE</color>
+    <color name="purple_dark">#4A32A8</color>
+    <color name="purple_light">#7D5FD3</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#2C3E50</color>
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="text_gray">#7F8C8D</color>
+    <color name="text_light_gray">#BDC3C7</color>
+    <color name="text_hint">#BDC3C7</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_light">#F9F9F9</color>
+    <color name="background_gray">#F5F5F5</color>
+    <color name="background_teal">#1BA39C</color>
+    <color name="background_teal_light">#E8F5F4</color>
+    <color name="background_purple_light">#E8E0F5</color>
+    <color name="background_purple_very_light">#F3F0FA</color>
+
+    <!-- Button Colors -->
+    <color name="btn_google_bg">#F5F5F5</color>
+    <color name="btn_phone_bg">#5E3FBE</color>
+    <color name="btn_teal_bg">#1BA39C</color>
+    <color name="btn_skip_bg">#E8E0F5</color>
+    <color name="btn_next_bg">#5E3FBE</color>
+
+    <!-- Border/Stroke Colors -->
+    <color name="border_gray">#E0E0E0</color>
+    <color name="border_light_gray">#EEEEEE</color>
+    <color name="border_purple">#5E3FBE</color>
+    <color name="border_teal">#1BA39C</color>
+
+    <!-- Indicator Colors -->
+    <color name="indicator_active_white">#FFFFFF</color>
+    <color name="indicator_inactive_white">#80FFFFFF</color>
+    <color name="indicator_active_teal">#1BA39C</color>
+    <color name="indicator_inactive_gray">#D1C4E9</color>
+
+    <!-- Progress Bar Colors -->
+    <color name="progress_active">#5E3FBE</color>
+    <color name="progress_inactive">#D1C4E9</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#E74C3C</color>
+    <color name="warning_orange">#F39C12</color>
+    <color name="info_blue">#3498DB</color>
+
+    <!-- Icon Colors -->
+    <color name="icon_white">#FFFFFF</color>
+    <color name="icon_gray">#7F8C8D</color>
+    <color name="icon_dark">#2C3E50</color>
+    <color name="icon_purple">#5E3FBE</color>
+    <color name="icon_teal">#1BA39C</color>
+    <color name="icon_green">#4CAF50</color>
+
+    <!-- Google Brand Colors (for Google Sign In) -->
+    <color name="google_blue">#4285F4</color>
+    <color name="google_red">#EA4335</color>
+    <color name="google_yellow">#FBBC05</color>
+    <color name="google_green">#34A853</color>
+
+    <!-- Overlay/Shadow Colors -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40000000</color>
+    <color name="shadow_light">#1A000000</color>
+
+    <!-- Divider Colors -->
+    <color name="divider_light">#E0E0E0</color>
+    <color name="divider_gray">#BDBDBD</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+    <!-- Standard Android Colors (for compatibility) -->
+    <color name="colorPrimary">#5E3FBE</color>
+    <color name="colorPrimaryDark">#4A32A8</color>
+    <color name="colorAccent">#1BA39C</color>
+
+    <!-- Additional UI Colors -->
+    <color name="ripple_effect">#20000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="input_background">#F9F9F9</color>
+
 </resources>

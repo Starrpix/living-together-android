@@ -1,3 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- App Name -->
     <string name="app_name">Living Together</string>
+
+    <!-- Splash Screen -->
+    <string name="app_title">Living Together</string>
+    <string name="app_subtitle">Find Your Perfect Roommate</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Find your perfect roommate in Nepal</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="continue_with_phone">Continue with Phone</string>
+    <string name="no_account_signup">Don\'t have an account? Sign Up</string>
+
+    <!-- Onboarding Screen -->
+    <string name="skip">Skip</string>
+    <string name="welcome_to_app">Welcome to Living\nTogether</string>
+    <string name="onboarding_description">Find your perfect roommate in Nepal.\nWe prioritize your safety, compatibility, and\npeace of mind.</string>
+    <string name="verified_profiles">Verified Profiles</string>
+    <string name="verified_profiles_desc">Every member is manually verified for\nyour safety and security.</string>
+    <string name="smart_matching">Smart Matching</string>
+    <string name="smart_matching_desc">Our algorithm helps you find\nroommates who fit your lifestyle.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Profile Setup Screen -->
+    <string name="about_you">About you</string>
+    <string name="step_indicator">Step 1 of 5</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="date_placeholder">MM / DD / YYYY</string>
+    <string name="gender">Gender</string>
+    <string name="select_gender">Select your gender</string>
+    <string name="add_photos">Add photos</string>
+    <string name="photo_upload_instruction">Upload up to 4 photos. A clear face photo is required.</string>
+    <string name="bio">Bio</string>
+    <string name="bio_placeholder">Tell us about yourself, your lifestyle, and\nwhat you\'re looking for in a roommate.</string>
+    <string name="next">Next</string>
+
+    <!-- Hints -->
+    <string name="hint_first_name">Sita</string>
+    <string name="hint_last_name">Shrestha</string>
+
+    <!-- Content Descriptions (for accessibility) -->
+    <string name="house_icon">House Icon</string>
+    <string name="people_icon">People Icon</string>
+    <string name="verified_icon">Verified Icon</string>
+    <string name="smart_matching_icon">Smart Matching Icon</string>
+    <string name="back_button">Back Button</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="google_icon">Google Icon</string>
+
+    <!-- Gender Options Array -->
+    <string-array name="gender_array">
+        <item>Select your gender</item>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Non-binary</item>
+        <item>Prefer not to say</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Error Messages -->
+    <string name="error_first_name_required">First name is required</string>
+    <string name="error_last_name_required">Last name is required</string>
+    <string name="error_dob_required">Date of birth is required</string>
+    <string name="error_gender_required">Please select your gender</string>
+    <string name="error_photo_required">At least one photo is required</string>
+    <string name="error_invalid_date">Please enter a valid date</string>
+    <string name="error_age_requirement">You must be at least 18 years old</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_google_signin">Google Sign In</string>
+    <string name="toast_phone_signin">Phone Sign In</string>
+    <string name="toast_signup">Sign Up</string>
+    <string name="toast_skipped">Skipped</string>
+    <string name="toast_moving_step2">Moving to Step 2</string>
+    <string name="toast_photo_added">Photo added successfully</string>
+    <string name="toast_photo_removed">Photo removed</string>
+
+    <!-- Buttons -->
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Dialog Messages -->
+    <string name="dialog_exit_title">Exit Profile Setup?</string>
+    <string name="dialog_exit_message">Your progress will be lost. Are you sure you want to exit?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+
+    <!-- Progress Steps -->
+    <string name="step_1_of_5">Step 1 of 5</string>
+    <string name="step_2_of_5">Step 2 of 5</string>
+    <string name="step_3_of_5">Step 3 of 5</string>
+    <string name="step_4_of_5">Step 4 of 5</string>
+    <string name="step_5_of_5">Step 5 of 5</string>
+
+    <!-- Additional Labels -->
+    <string name="location">Location</string>
+    <string name="preferences">Preferences</string>
+    <string name="lifestyle">Lifestyle</string>
+    <string name="budget">Budget</string>
+    <string name="verification">Verification</string>
+
 </resources>

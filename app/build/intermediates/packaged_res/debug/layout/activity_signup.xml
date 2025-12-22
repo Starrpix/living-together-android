@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_end="731dp" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_begin="836dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_begin="36dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_begin="693dp" />
+
+    <View
+        android:id="@+id/view2"
+        android:layout_width="422dp"
+        android:layout_height="352dp"
+        android:background="#0C29AB"
+        android:backgroundTint="#1D0CA2"
+        android:visibility="visible"
+        tools:layout_editor_absoluteX="-11dp"
+        tools:layout_editor_absoluteY="0dp"
+        tools:visibility="visible" />
+
+
+    <View
+        android:id="@+id/view3"
+        android:layout_width="417dp"
+        android:layout_height="380dp"
+        android:background="#6B6868"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="352dp" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="350dp"
+        android:layout_height="455dp"
+        app:cardCornerRadius="15dp"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="165dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="80dp"
+                android:layout_marginVertical="15dp"
+                android:fontFamily="sans-serif-black"
+                android:text="Create an account"
+                android:textSize="22dp" />
+
+            <EditText
+                android:id="@+id/editTextText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="25dp"
+                android:layout_marginTop="10dp"
+                android:background="#EFEEEE"
+                android:ems="10"
+                android:inputType="text"
+                android:outlineProvider="paddedBounds"
+                android:padding="14dp"
+                android:text="Username"
+                android:textColor="@color/black" />
+
+            <EditText
+                android:id="@+id/editTextText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="25dp"
+                android:layout_marginTop="10dp"
+                android:ems="10"
+                android:inputType="text"
+                android:padding="14dp"
+                android:background="#EFEEEE"
+                android:outlineProvider="paddedBounds"
+                android:text="Email Address"
+                android:textColor="@color/black" />
+
+
+            <EditText
+                android:id="@+id/editTextText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="25dp"
+                android:layout_marginTop="10dp"
+                android:ems="10"
+                android:inputType="text"
+                android:padding="14dp"
+                android:background="#EFEEEE"
+                android:outlineProvider="paddedBounds"
+                android:text="Password"
+                android:textColor="@color/black" />
+
+            <RadioGroup
+                android:layout_width="233dp"
+                android:layout_height="wrap_content"
+
+
+            <RadioButton
+                android:id="@+id/radioButton3"
+                android:layout_width="96dp"
+                android:layout_height="wrap_content"
+                android:text="Male" />
+
+            <RadioButton
+                android:id="@+id/radioButton3"
+                android:layout_width="93dp"
+                android:layout_height="wrap_content"
+                android:text="Female" />
+        </RadioGroup>
+
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back to Login"
+        android:textColor="@color/white"
+        android:textSize="15dp"
+        tools:layout_editor_absoluteX="160dp"
+        tools:layout_editor_absoluteY="652dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
